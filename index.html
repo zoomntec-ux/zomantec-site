@@ -105,6 +105,15 @@ footer img{height:38px;display:block;margin:0 auto 10px}
 .fgrid a{display:block;color:var(--mute);padding:3px 0}.fgrid a:hover{color:var(--ink)}
 .fgrid h4{margin-bottom:8px}
 .vals{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+h1 b{font-weight:inherit}
+[data-html] p{color:var(--mute)}
+[data-html] p+p{margin-top:12px}
+.work{padding:0;overflow:hidden}
+.work .wimg{aspect-ratio:4/3;background:var(--bg2);overflow:hidden}
+.work .wimg img{width:100%;height:100%;object-fit:cover;display:block}
+.work h3{font-size:19px;margin:16px 20px 6px}
+.work p{color:var(--mute);font-size:14.5px;margin:0 20px 20px}
 .stats-sec{padding:36px 0 8px}
 .stats{display:flex;justify-content:center;align-items:center;gap:46px;background:linear-gradient(135deg,#fff8e6,#eef4ff);border:1px solid var(--line);border-radius:22px;padding:22px 30px;box-shadow:0 12px 30px rgba(19,26,46,.07)}
 .stat{text-align:center}
@@ -128,9 +137,10 @@ footer img{height:38px;display:block;margin:0 auto 10px}
 .av{width:118px;height:118px;border-radius:50%;border:1.5px dashed #c9bd97;background:#fffdf6;display:grid;place-items:center;margin:0 auto 16px;color:#8a7a45;font-size:12px;line-height:1.6;text-align:center;padding:10px;box-sizing:border-box}
 img.av{border:0;object-fit:cover;padding:0;background:#eee}
 .tcard h3{font-size:21px;margin-bottom:6px}
-.founder{max-width:430px;margin:0 auto}
+.founder{display:grid;grid-template-columns:repeat(auto-fit,300px);justify-content:center;gap:24px}
 .portrait{position:relative;border-radius:26px;background:#fff;padding:10px;border:1px solid var(--line);box-shadow:0 18px 44px rgba(19,26,46,.12)}
 .portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 16%;display:block;border-radius:18px}
+.mono{width:100%;aspect-ratio:4/5;border-radius:18px;background:linear-gradient(150deg,#f4e4ae,#e6cd85 55%,#d9bb60);display:grid;place-items:center;color:#2a2314;font-weight:900;font-size:64px;letter-spacing:2px;text-shadow:0 1px 0 rgba(255,255,255,.45)}
 .plate{position:absolute;left:24px;right:24px;bottom:24px;background:rgba(255,255,255,.97);border:1px solid var(--line);border-top:3px solid var(--gold2);border-radius:14px;padding:12px 16px;text-align:center;box-shadow:0 10px 24px rgba(19,26,46,.14)}
 .plate b{display:block;font-size:18px;color:var(--ink)}
 .plate span{display:block;margin-top:3px;color:var(--mute);font-size:12.5px;line-height:1.6}
@@ -151,9 +161,9 @@ body:not(.pv) .opt{display:none}
   <div class="blob b1"></div><div class="blob b2"></div>
   <div class="wrap">
     <div>
-      <span class="tag">شركة زومانتك للاستشارات التسويقية</span>
-      <h1>بنكبّر مبيعاتك على <span>أمازون ونون وجوميا</span></h1>
-      <p class="lead">بندير حساب البائع بتاعك من الألف للياء، وبنعمل لبراندك حضور قوي على السوشيال ميديا. أنت ركّز في منتجك وإحنا نسوّقه.</p>
+      <span class="tag" data-c="home.tag">شركة زومانتك للاستشارات التسويقية</span>
+      <h1><b data-c="home.hero1">بنكبّر مبيعاتك على</b> <span data-c="home.hero2">أمازون ونون وجوميا</span></h1>
+      <p class="lead" data-c="home.lead">بندير حساب البائع بتاعك من الألف للياء، وبنعمل لبراندك حضور قوي على السوشيال ميديا. أنت ركّز في منتجك وإحنا نسوّقه.</p>
       <div class="cta">
         <a class="btn btn-wa" data-wa="أهلاً زومانتك، عايز أعرف أكتر عن خدماتكم">اطلب خدمتك على واتساب</a>
         <a class="btn btn-ghost" href="#packages">شوف الباقات</a>
@@ -187,7 +197,7 @@ body:not(.pv) .opt{display:none}
   <span class="pl amz">amazon<i>.</i></span><span class="pl noon">noon</span><span class="pl jum">JUMIA</span>
 </div></div></div>
 
-<section class="stats-sec"><div class="wrap"><div class="stats">
+<section class="stats-sec"><div class="wrap"><div class="stats" data-list="stats">
 <div class="stat"><b>65<i>+</i></b><span>سيلر متعاقدين معانا لإدارة حساباتهم</span></div>
 <div class="sep"></div>
 <div class="stat"><b>3</b><span>منصات بيع: أمازون، نون، جوميا</span></div>
@@ -203,7 +213,7 @@ body:not(.pv) .opt{display:none}
 
 <section class="amz-band"><div class="wrap"><div class="amz-card">
 <div class="amz-logo">amazon<i>.</i></div>
-<div class="amz-txt"><h2>متعاقدين مع أمازون</h2><p>وبنشتغل على أمازون مصر: بنسجل تجار جدد على أمازون، وندير حسابات البائعين ونتابع طلباتهم.</p></div>
+<div class="amz-txt"><h2 data-c="home.amazon_title">متعاقدين مع أمازون</h2><p data-c="home.amazon_text">وبنشتغل على أمازون مصر: بنسجل تجار جدد على أمازون، وندير حسابات البائعين ونتابع طلباتهم.</p></div>
 <a class="btn btn-amz" data-wa="أهلاً زومانتك، عايز أعرف أكتر عن الشغل على أمازون">اعرف أكتر</a>
 </div></div></section><section class="soft"><div class="wrap"><div class="sec-h"><small>ليه زومانتك</small><h2>شغل منظم ومتابعة على حسابك</h2></div>
 <div class="grid g4">
@@ -214,7 +224,7 @@ body:not(.pv) .opt{display:none}
 </div></div></section>
 <section id="packages" class="soft"><div class="wrap">
   <div class="sec-h"><small>باقات السوشيال ميديا</small><h2>اختار الباقة اللي تناسبك</h2><p>ابعتلنا على واتساب ونظبطلك الباقة على قد احتياجك</p></div>
-  <div class="grid packs">
+  <div class="grid packs" data-list="packages">
     <!-- لتعديل تفاصيل أي باقة: غيّر النص جوه <div class="desc"> -->
     <div class="card pack p1"><div class="name">الباقة الأولى</div><div class="price">6000</div><div class="cur">جنيه</div>
       <div class="desc ph">أضف هنا تفاصيل الباقة الأولى (6000)</div>
@@ -228,14 +238,16 @@ body:not(.pv) .opt{display:none}
   </div>
 </div></section>
 
-<section class="opt"><div class="wrap"><div class="sec-h"><small>أعمالنا</small><h2>نماذج من شغلنا</h2></div>
+<section class="opt" id="works-sec"><div class="wrap"><div class="sec-h"><small>أعمالنا</small><h2>نماذج من شغلنا</h2></div>
+<div class="grid g3" data-list="works"></div>
 <div class="ph" style="text-align:center;padding:30px">مكان لنتائج وصور أعمال حقيقية. أضف هنا قصص نجاح عملاء بعد موافقتهم.</div></div></section>
 <section class="soft faq"><div class="wrap" style="max-width:780px"><div class="sec-h"><small>أسئلة شائعة</small><h2>أسئلة بتتسأل كتير</h2></div>
+<div data-list="faq">
 <details><summary>إيه المنصات اللي بتديروها؟</summary><p>بندير حسابات البائعين على أمازون ونون وجوميا.</p></details>
 <details><summary>إزاي أبدأ معاكم؟</summary><p>ابعتلنا على واتساب وقولنا نشاطك، وهنحدد معاك الخدمة المناسبة.</p></details>
 <details><summary>إيه اللي بتشمله كل باقة سوشيال ميديا؟</summary><p>الأسعار 6000 و10000 و15000 جنيه. تفاصيل كل باقة بنأكدها معاك على واتساب.</p></details>
 <details><summary>هل الأسعار شهرية؟</summary><p>اسأل فريقنا على واتساب وهيوضحلك.</p></details>
-</div></section><section id="how"><div class="wrap">
+</div></div></section><section id="how"><div class="wrap">
   <div class="sec-h"><small>إزاي نشتغل</small><h2>تلات خطوات وتبدأ</h2></div>
   <div class="grid steps">
     <div class="card step"><div class="n">1</div><h3>تكلمنا على واتساب</h3><p>قولنا نشاطك بيبيع إيه وعايز توصل لإيه.</p></div>
@@ -249,7 +261,8 @@ body:not(.pv) .opt{display:none}
 <footer style="border-top:1px solid var(--line);background:var(--bg2);padding:44px 0 90px"><div class="wrap"><div class="fgrid">
 <div><img src="logo.png" alt="Zoomntec" style="height:46px;margin:0 0 10px"><p style="color:var(--mute);font-size:14px">شركة زومانتك للاستشارات التسويقية. إدارة حسابات البائعين على أمازون ونون وجوميا وخدمات السوشيال ميديا.</p></div>
 <div><h4>الصفحات</h4><a href="index.html">الرئيسية</a><a href="about.html">من نحن</a><a href="services.html">خدماتنا</a><a href="contact.html">تواصل معنا</a></div>
-<div><h4>تواصل</h4><a data-wa="أهلاً زومانتك">واتساب: 01018696507</a><a href="mailto:zoomntec@gmail.com" dir="ltr" style="text-align:right">zoomntec@gmail.com</a><span style="display:block;color:var(--mute);font-size:14px;padding:3px 0;line-height:1.7">القليوبية - طوخ - شارع بنك اسكندرية</span></div></div>
+<div><h4>تواصل</h4><a data-wa="أهلاً زومانتك">واتساب: <span data-c="contact.phone">01018696507</span></a><a href="mailto:zoomntec@gmail.com" dir="ltr" style="text-align:right" data-c="contact.email">zoomntec@gmail.com</a><span style="display:block;color:var(--mute);font-size:14px;padding:3px 0;line-height:1.7" data-c="contact.address">محافظة القليوبية - مدينة طوخ - شارع بنك اسكندرية</span></div></div>
 <p style="text-align:center;color:var(--mute);font-size:14px;margin-top:26px">© شركة زومانتك للاستشارات التسويقية</p></div></footer>
 <a class="float" data-wa="أهلاً زومانتك" aria-label="واتساب"><svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.7 1.9 6.6L3 29l7.1-1.9c1.9 1 4 1.6 6.2 1.6 6.9 0 12.6-5.6 12.6-12.5S22.900 3 16 3zm0 22.900c-2 0-3.900-.6-5.500-1.600l-.4-.2-4.200 1.100 1.100-4.100-.3-.4a10.300 10.300 0 0 1-1.600-5.500C5.100 9.800 10 5.200 16 5.200S26.900 9.800 26.900 15.500 22 25.900 16 25.900zm5.800-7.700c-.3-.2-1.900-.9-2.200-1s-.5-.2-.7.200-.8 1-1 1.200-.4.200-.7.100a8.500 8.500 0 0 1-4.200-3.700c-.3-.6.300-.5.900-1.700.1-.2 0-.4 0-.5l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6a1.200 1.200 0 0 0-.9.400 3.700 3.700 0 0 0-1.100 2.700c0 1.600 1.200 3.200 1.300 3.400s2.300 3.600 5.600 5c2 .9 2.800.9 3.800.8.600-.1 1.900-.8 2.200-1.500s.3-1.400.2-1.500-.3-.2-.6-.4z"/></svg></a>
+<script src="site.js"></script>
 <script src="app.js"></script></body></html>
