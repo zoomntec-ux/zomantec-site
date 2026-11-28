@@ -5,7 +5,7 @@
     "phone2": "",
     "email": "zoomntec@gmail.com",
     "address": "محافظة القليوبية - مدينة طوخ - شارع بنك اسكندرية",
-    "hours": "يومياً من الساعه 11 صباحاً حتى الساعة 7 مساءاً"
+    "hours": ""
   },
   "home": {
     "tag": "شركة زومانتك للاستشارات التسويقية",
@@ -53,6 +53,11 @@
       "name": "م / أحمد قنديل",
       "role": "رئيس مجلس إدارة شركة زومانتك للاستشارات التسويقية",
       "photo": "team-ahmed.jpg"
+    },
+    {
+      "name": "Aya Essam",
+      "role": "Social Media & E-Commerce Specialist",
+      "photo": "media/1795865089879-ZOOMNTEC-Marketing-Dashboard.png"
     }
   ],
   "works": [],
